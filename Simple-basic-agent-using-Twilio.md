@@ -75,15 +75,17 @@
 ```
 </details>
 
-
+<br/>
 
 2. The response of the previous API will return a uuid as the `agent_id`. Use this `agent_id` to initiate a call via the telephony server running on 8001 port (for Twilio) or 8002 port (for Plivo) at `http://localhost:8001/call`
 
 <details>
-<summary>Call Payload</summary><br>
+<summary>Call Payload</summary>
 ```
 {
     "agent_id": "4c19700b-227c-4c2d-8bgf-42dfe4b240fc",
-    "recipient_phone_number": "+19876543210",
+    "recipient_phone_number": "+19876543210"
 }
 ```
+
+</details>
